@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Frontend Mentor | [Challenge Name Here]</title>
+  </head>
+  <body>
+    <div>
+      <header
+        class="bg-[#f8f9fe] flex flex-row py-[40px] px-[80px] justify-between"
+      >
+        <div class="flex flex-col">
+          <h1 class="font-bold text-[30px]">Social Media Dashboard</h1>
+          <p class="">Total Followers: 23,004</p>
+        </div>
+        <div
+          class="button flex flex-row gap-[20px] justify-center items-center"
+        >
+          <p class="font-semibold text-gray-400">Dark Mode</p>
+          <img
+            class="w-[60px] h-[50px]"
+            src="images/Screenshot 2026-01-15 at 09.23.08.png"
+            alt=""
+          />
+        </div>
+      </header>
+
+      <div class="box">
+        <div
+          class="first-row flex flex-row justify-center items-center gap-[30px] pt-[20px]"
+        >
+          <div
+            class="box1 flex flex-col items-center bg-[#f0f3fa] w-[270px] rounded-[9px] border-t-4 border-blue-500 py-[30px]"
+          >
+            <div class="flex flex-row gap-[14px]">
+              <img
+                class="w-[25px] h-[23px]"
+                src="images/icon-facebook.svg"
+                alt=""
+              />
+              <span class="font-semibold">@nathanf</span>
+            </div>
+            <div class="flex flex-col gap-[1px]">
+              <h2 class="font-bold text-[65px]">1987</h2>
+              <p class="text-gray-600 translate-x-[10px] translate-y-[-16px]">
+                F O L L O W E R S
+              </p>
+            </div>
+            <div class="flex flex-row justify-center items-center gap-[6px]">
+              <img class="w-[13px] h-[7px]" src="images/icon-up.svg" alt="" />
+              <p class="text-green-600">12 Today</p>
+            </div>
+          </div>
+
+          <div
+            class="box2 flex flex-col items-center bg-[#f0f3fa] w-[270px] rounded-[9px] border-t-4 border-blue-500 py-[30px]"
+          >
+            <div class="flex flex-row gap-[14px]">
+              <img
+                class="w-[25px] h-[23px]"
+                src="images/icon-facebook.svg"
+                alt=""
+              />
+              @nathanf
+            </div>
+            <h2 class="font-bold text-[65px]">1044</h2>
+            <p class="text-gray-600 translate-x-[10px] translate-y-[-16px]">
+              F O L L O W E R S
+            </p>
+            <div class="flex flex-row justify-center items-center gap-[6px]">
+              <img class="w-[13px] h-[7px]" src="images/icon-up.svg" alt="" />
+              <p class="text-green-600">99 Today</p>
+            </div>
+          </div>
+          <div
+            class="box3 relative flex flex-col items-center bg-[#f0f3fa] w-[270px] py-[30px] rounded-[12px] overflow-hidden"
+          >
+            <div
+              class="absolute top-0 left-0 w-full h-[4px] bg-gradient-to-r from-yellow-400 to-pink-500"
+            ></div>
+
+            <div class="flex flex-row gap-[14px]">
+              <img
+                class="w-[25px] h-[23px]"
+                src="images/icon-instagram.svg"
+                alt=""
+              />
+              @realnathanf
+            </div>
+            <h2 class="font-bold text-[65px]">11k</h2>
+            <p class="text-gray-600 translate-x-[10px] translate-y-[-16px]">
+              F O L L O W E R S
+            </p>
+            <div class="flex flex-row justify-center items-center gap-[6px]">
+              <img class="w-[13px] h-[7px]" src="images/icon-up.svg" alt="" />
+              <p class="text-green-600">1099 Today</p>
+            </div>
+          </div>
+          <div
+            class="box4 flex flex-col items-center bg-[#f0f3fa] w-[270px] rounded-[9px] border-t-4 border-red-700 py-[30px]"
+          >
+            <div class="flex flex-row gap-[14px]">
+              <img
+                class="w-[25px] h-[23px]"
+                src="images/icon-youtube.svg"
+                alt=""
+              />
+              Nathan F.
+            </div>
+            <h2 class="font-bold text-[65px]">8239</h2>
+            <p class="text-gray-600 translate-x-[1px] translate-y-[-16px]">
+              S U B S C R I B E R S
+            </p>
+            <div class="flex flex-row justify-center items-center gap-[6px]">
+              <img class="w-[13px] h-[7px]" src="images/icon-down.svg" alt="" />
+              <p class="text-red-600">144 Today</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="second-row flex flex-col gap-[30px] pt-[20px] px-[147px]">
+          <h3 class="font-bold text-gray-500 text-[20px]">Overview - Today</h3>
+          <div class="sr-1 gap-[30px] flex flex-row">
+            <div
+              class="box5 bg-[#f2f2fa] w-[270px] flex flex-col gap-[30px] py-[15px] pt-[30px] px-[30px] rounded-[9px]"
+            >
+              <div class="flex flex-row justify-between">
+                <span class="font-bold text-gray-600">Page Views </span>
+                <img
+                  class="w-[25px] h-[23px]"
+                  src="images/icon-facebook.svg"
+                  alt=""
+                />
+              </div>
+              <div class="flex flex-row justify-between items-center">
+                <h3 class="font-bold text-[40px]">87</h3>
+                <div
+                  class="flex flex-row justify-center items-center gap-[5px]"
+                >
+                  <img
+                    class="w-[13px] h-[7px]"
+                    src="images/icon-up.svg"
+                    alt=""
+                  />
+                  <p class="text-green-600">3%</p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="box5 bg-[#f2f2fa] w-[270px] flex flex-col gap-[30px] py-[15px] pt-[30px] px-[30px] rounded-[9px]"
+            >
+              <div class="flex flex-row justify-between">
+                <span class="font-bold text-gray-600">Likes </span>
+                <img
+                  class="w-[25px] h-[23px]"
+                  src="images/icon-facebook.svg"
+                  alt=""
+                />
+              </div>
+              <div class="flex flex-row justify-between items-center">
+                <h3 class="font-bold text-[40px]">52</h3>
+                <div
+                  class="flex flex-row justify-center items-center gap-[5px]"
+                >
+                  <img
+                    class="w-[13px] h-[7px]"
+                    src="images/icon-down.svg"
+                    alt=""
+                  />
+                  <p class="text-red-600">2%</p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="box7 bg-[#f2f2fa] w-[270px] flex flex-col gap-[30px] py-[15px] pt-[30px] px-[30px] rounded-[9px]"
+            >
+              <div class="flex flex-row justify-between">
+                <span class="font-bold text-gray-600">Likes </span>
+                <img
+                  class="w-[25px] h-[23px]"
+                  src="images/icon-instagram.svg"
+                  alt=""
+                />
+              </div>
+              <div class="flex flex-row justify-between items-center">
+                <h3 class="font-bold text-[40px]">5462</h3>
+                <div
+                  class="flex flex-row justify-center items-center gap-[5px]"
+                >
+                  <img
+                    class="w-[13px] h-[7px]"
+                    src="images/icon-up.svg"
+                    alt=""
+                  />
+                  <p class="text-green-600">2257%</p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="box7 bg-[#f2f2fa] w-[270px] flex flex-col gap-[30px] py-[15px] pt-[30px] px-[30px] rounded-[9px]"
+            >
+              <div class="flex flex-row justify-between">
+                <span class="font-bold text-gray-600">Profile Views </span>
+                <img
+                  class="w-[25px] h-[23px]"
+                  src="images/icon-instagram.svg"
+                  alt=""
+                />
+              </div>
+              <div class="flex flex-row justify-between items-center">
+                <h3 class="font-bold text-[40px]">52k</h3>
+                <div
+                  class="flex flex-row justify-center items-center gap-[5px]"
+                >
+                  <img
+                    class="w-[13px] h-[7px]"
+                    src="images/icon-up.svg"
+                    alt=""
+                  />
+                  <p class="text-green-600">1375%%</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="sr-2 gap-[30px] flex flex-row pb-[80px]">
+            <div
+              class="box8 bg-[#f2f2fa] w-[270px] flex flex-col gap-[30px] py-[15px] pt-[30px] px-[30px] rounded-[9px]"
+            >
+              <div class="flex flex-row justify-between">
+                <span class="font-bold text-gray-600">Retweets </span>
+                <img
+                  class="w-[25px] h-[23px]"
+                  src="images/icon-twitter.svg"
+                  alt=""
+                />
+              </div>
+              <div class="flex flex-row justify-between items-center">
+                <h3 class="font-bold text-[40px]">117</h3>
+                <div
+                  class="flex flex-row justify-center items-center gap-[5px]"
+                >
+                  <img
+                    class="w-[13px] h-[7px]"
+                    src="images/icon-up.svg"
+                    alt=""
+                  />
+                  <p class="text-green-600">303%</p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="box5 bg-[#f2f2fa] w-[270px] flex flex-col gap-[30px] py-[15px] pt-[30px] px-[30px] rounded-[9px]"
+            >
+              <div class="flex flex-row justify-between">
+                <span class="font-bold text-gray-600">Likes </span>
+                <img
+                  class="w-[25px] h-[23px]"
+                  src="images/icon-twitter.svg"
+                  alt=""
+                />
+              </div>
+              <div class="flex flex-row justify-between items-center">
+                <h3 class="font-bold text-[40px]">507</h3>
+                <div
+                  class="flex flex-row justify-center items-center gap-[5px]"
+                >
+                  <img
+                    class="w-[13px] h-[7px]"
+                    src="images/icon-up.svg"
+                    alt=""
+                  />
+                  <p class="text-green-600">253%</p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="box7 bg-[#f2f2fa] w-[270px] flex flex-col gap-[30px] py-[15px] pt-[30px] px-[30px] rounded-[9px]"
+            >
+              <div class="flex flex-row justify-between">
+                <span class="font-bold text-gray-600">Likes </span>
+                <img
+                  class="w-[25px] h-[23px]"
+                  src="images/icon-youtube.svg"
+                  alt=""
+                />
+              </div>
+              <div class="flex flex-row justify-between items-center">
+                <h3 class="font-bold text-[40px]">107</h3>
+                <div
+                  class="flex flex-row justify-center items-center gap-[5px]"
+                >
+                  <img
+                    class="w-[13px] h-[7px]"
+                    src="images/icon-down.svg"
+                    alt=""
+                  />
+                  <p class="text-red-600">19%</p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="box7 bg-[#f2f2fa] w-[270px] flex flex-col gap-[30px] py-[15px] pt-[30px] px-[30px] rounded-[9px]"
+            >
+              <div class="flex flex-row justify-between">
+                <span class="font-bold text-gray-600">Total Views </span>
+                <img
+                  class="w-[25px] h-[23px]"
+                  src="images/icon-youtube.svg"
+                  alt=""
+                />
+              </div>
+              <div class="flex flex-row justify-between items-center">
+                <h3 class="font-bold text-[40px]">1407</h3>
+                <div
+                  class="flex flex-row justify-center items-center gap-[5px]"
+                >
+                  <img
+                    class="w-[13px] h-[7px]"
+                    src="images/icon-down.svg"
+                    alt=""
+                  />
+                  <p class="text-red-600">12%</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
